@@ -1,0 +1,6 @@
+faiss-cpu>=1.7.4
+numpy>=1.24
+h5py>=3.9
+sentence-transformers>=2.2
+matplotlib>=3.7
+tqdm>=4.65
